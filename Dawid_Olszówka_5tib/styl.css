@@ -1,0 +1,52 @@
+* {
+    font-family: Garamond, serif;
+    text-align: center;
+}
+body {
+    margin: 0;
+}
+#glowny {
+    display: flex;
+}
+#naglowek , #footer {
+    background-color: skyblue;
+    margin: 10px;
+    padding: 8px;
+    border-radius: 20px;
+}
+#boczny {
+    width: 30%; 
+}
+#sekcja {
+    width: 70%;
+    height: 300px;
+    overflow: auto;   
+}
+#nawigacja {
+    background-color: AliceBlue;
+    height: 280px; 
+    margin: 10px;
+    padding: 8px;
+    border-radius: 20px;   
+}
+img{ 
+    margin: 4px;
+    float: left;
+}
+#tabela{
+    width: 90%;
+    border: 1px dotted black;
+    float: left;
+}
+a {
+    display: block;
+    background-color: dodgerblue;
+    color: white;
+    width: 65%;
+    font-size: 130%;
+    margin: 10px;
+    text-decoration: none;
+}
+a::hover{
+    background-color: royalblue;
+}

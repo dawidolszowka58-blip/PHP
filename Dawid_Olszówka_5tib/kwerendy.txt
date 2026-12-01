@@ -1,0 +1,15 @@
+1.------------------------------------------------------------------
+SELECT kontynenty.idKontynent , kontynenty.nazwa FROM `kontynenty`;
+
+2.----------------------------------------------------
+SELECT obiekty.nazwa , obiekty.wartoscCechy , obiekty.plik 
+FROM `obiekty`
+WHERE obiekty.panstwo = 'Polska' and idRodzaj = 10
+3.------------------------------------------------------
+SELECT obiekty.idObiekt , obiekty.panstwo , obiekty.nazwa , obiekty.wartoscCechy
+FROM `obiekty` 
+WHERE idRodzaj=10 and  idKontynent = 6 
+4.-----------------------------------------------------
+INSERT INTO osiagniecia VALUES (NULL, 34, 2);
+5.-----------------------------------------------------------------
+SELECT turysci.idTurysta , turysci.nick FROM `turysci`
